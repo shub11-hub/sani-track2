@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182896914577",
+    "project_id": "sanitrack-a66dd",
+    "storage_bucket": "sanitrack-a66dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182896914577:android:937727b8d55351f254cf30",
+        "android_client_info": {
+          "package_name": "com.example.sani_track"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3yfk3RT-gp_4aA15HiOwtm1e54XpK-P4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

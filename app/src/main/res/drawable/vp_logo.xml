@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="36dp"
+    android:viewportWidth="140"
+    android:viewportHeight="36">
+
+    <!-- "VP" Monogram -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4,6 H14 L20,24 L26,6 H34 L23,30 H15 Z M34,6 H46 C50.4,6 54,9.6 54,14 C54,18.4 50.4,22 46,22 H41 V30 H34 Z M41,11 V17 H46 C47.7,17 49,15.7 49,14 C49,12.3 47.7,11 46,11 Z" />
+
+    <!-- Divider Line -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M60,4 V32" />
+
+    <!-- Vidyalankar Polytechnic Text representation -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,8 L71,8 L74,18 L77,8 L80,8 L75,20 L72,20 Z M82,8 H85 V20 H82 Z M87,8 H92 C95,8 97,10 97,14 C97,18 95,20 92,20 H87 Z M89,10 V18 H92 C93.5,18 95,16.5 95,14 C95,11.5 93.5,10 92,10 Z M68,22 H74 C76,22 77,23 77,25 C77,27 76,28 74,28 H70 V32 H68 Z M70,24 V26 H74 C74.8,26 75.2,25.6 75.2,25 C75.2,24.4 74.8,24 74,24 Z M79,26 C79,23.8 80.8,22 83,22 C85.2,22 87,23.8 87,26 C87,28.2 85.2,30 83,30 C80.8,30 79,28.2 79,26 Z" />
+</vector>
